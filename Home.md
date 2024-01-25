@@ -8,3 +8,5 @@ This guide will mainly cover the features exclusive to Psych Engine DS.
 
 If you're using the source code and can't compile it, refer to "README.md" or "read_this_if_you_cant_compile.txt" for more details. 
 Both of those are included in the source code.
+
+Keep in mind that most of these mages might be a work-in-progress...
