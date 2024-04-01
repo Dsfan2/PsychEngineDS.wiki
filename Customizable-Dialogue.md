@@ -16,11 +16,13 @@ You'll notice that there are two main tabs, "Current Line" and "Dialogue File".
 _____________________________________
 # Editing the current line
 
-There are four line options you can edit.
+There are six line options you can edit.
 - Character: Is what is says, the character that appears on the current dialogue line. (Must be the same name as a Dialogue Character JSON file)
 - Delay/Speed: Determines the rate as which the letters on the dialogue string appear at. (The speed won't show up in the editor, but it will appear when the dialogue JSON is executed.)
 - Sound File Name: Determines the sound that the dialogue makes per letter.
 - Text: The current line of dialogue, obviously.
+- Box Animation: The name of the current animation for the dialogue box (DO NOT INCLUDE "open" OR "idle" IN IT, AS THE ENGINE WILL HANDLE THAT AUTOMATICALLY!)
+- Disable Fade BG: Makes the Fade BG completely invisible for that line.
 
 ![](https://github.com/Dsfan2/PsychEngineDS/blob/main/docs/img/curlinepage.png)
 _____________________________________
